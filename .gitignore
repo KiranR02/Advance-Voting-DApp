@@ -1,0 +1,42 @@
+# Dependencies
+node_modules/
+web3/node_modules/
+
+# Environment files and secrets
+.env
+.env.*
+**/.env
+**/.env.*
+!.env.example
+
+# Next.js
+.next/
+out/
+
+# Build and testing
+build/
+coverage/
+
+# Hardhat generated files
+web3/artifacts/
+web3/cache/
+web3/typechain-types/
+cache/
+typechain/
+typechain-types/
+
+# Debug logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Miscellaneous
+.DS_Store
+*.pem
+.vercel/
+.pnp
+.pnp.js
+
+# Generated files
+coverage.json
