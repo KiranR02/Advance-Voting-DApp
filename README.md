@@ -41,16 +41,6 @@ Build a real-world Blockchain Voting DApp project using Next.js, Solidity, Wagmi
 
 💸 Build real-world dApps that can attract users and generate revenue through staking and referrals!
 
-🔔 Don’t forget to Like, Share, and Subscribe for more Web3 tutorials!
-
-#### Deploying Dapp
-
-```
-  WATCH: Hostinger
-  Get : Discount 75%
-  URL: https://www.hostg.xyz/aff_c?offer_id=6&aff_id=139422
-```
-
 ### MULTI-CURRENCY ICO DAPP
 
 ```
@@ -108,15 +98,3 @@ If you download the final source code then you can follow the following instruct
   OPEN: ALCHEMY.COM
   URL: https://www.alchemy.com/
 ```
-
-## Important Links
-
-- [Get Pro Blockchain Developer Course](https://www.theblockchaincoders.com/pro-nft-marketplace)
-- [Support Creator](https://bit.ly/Support-Creator)
-- [All Projects Source Code](https://www.theblockchaincoders.com/SourceCode)
-
-## Authors
-
-- [@theblockchaincoders.com](https://www.theblockchaincoders.com/)
-- [@consultancy](https://www.theblockchaincoders.com/consultancy)
-- [@youtube](https://www.youtube.com/@daulathussain)
